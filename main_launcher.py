@@ -9,7 +9,7 @@ def main():
         print("Текущая директория:", os.getcwd())
         
         # Проверка существование BATа
-        bat_file = "run_parser.bat"
+        bat_file = "avito_parser_project/run_parser.bat"
         
         if not os.path.exists(bat_file):
             print(f"Ошибка: Файл {bat_file} не найден!")
@@ -34,8 +34,8 @@ def main():
 def create_required_files():
     """Создает необходимые файлы если они отсутствуют"""
     # Создание requirements.txt если его нет(тупо по приколу)
-    if not os.path.exists("requirements.txt"):
-        with open("requirements.txt", "w", encoding="utf-8") as f:
+    if not os.path.exists("avito_parser_project/requirements.txt"):
+        with open("avito_parser_project/requirements.txt", "w", encoding="utf-8") as f:
             f.write("""requests>=2.31.0
 beautifulsoup4>=4.12.0
 pandas>=2.0.0
@@ -45,7 +45,7 @@ fake-useragent>=1.4.0
         print("Создан requirements.txt")
     
     # Создание AvitoParser2.0.py если его нет(тупо по приколу)
-    if not os.path.exists("AvitoParser2.0.py"):
+    if not os.path.exists("avito_parser_project/AvitoParser2.0.py"):
         print("Внимание: Файл AvitoParser2.0.py не найден!")
         print("Убедитесь, что все файлы находятся в одной папке.")
 
